@@ -1,0 +1,15 @@
+{
+  "name": "@jmcg/maybe-await",
+  "description": "Execute synchronously where possible",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "John McIntyre Grimau",
+    "email": "194338419+jmcg-au@users.noreply.github.com",
+    "url": "https://www.jmcg.id.au/"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  }
+}
